@@ -168,5 +168,5 @@ try {
 if ($null -eq $uploaded -or -not $uploaded.browser_download_url) { Fail "Asset upload returned no download URL" }
 
 Write-Host "Release published: $tag"
-Write-Host "Asset: $($uploaded.browser_download_url lignes)"
+Write-Host "Asset: $($uploaded.browser_download_url)"
 Write-Host "Page:  $($release.html_url)"
